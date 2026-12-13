@@ -1,0 +1,25 @@
+# Chrome DevTools MCP（stdio）
+# 上游：https://github.com/ChromeDevTools/chrome-devtools-mcp
+# 包版本：chrome-devtools-mcp 1.13.0，全局安装于 /opt/homebrew/lib/node_modules
+# 启动参数：
+#   --no-usage-statistics  关闭 Google 的使用统计上报（chrome-devtools-mcp 自身的统计）
+#   --no-performance-crux  关闭性能工具向 Google CrUX API 发送 trace URL
+# 用绝对路径的 node + 入口脚本，避免 DSH 清洗环境后丢失 PATH。
+- insert:
+    - id: mcp-chrome-devtools
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: chrome-devtools
+        transport: stdio
+        command: /opt/homebrew/bin/node
+        args:
+          - /opt/homebrew/lib/node_modules/chrome-devtools-mcp/out/Default/gen/src/bin/chrome-devtools-mcp.js
+          - --no-usage-statistics
+          - --no-performance-crux
+        toolCallTimeoutMs: 120000
+        failOnStartupError: false
+        reconnect:
+          enabled: true
+          initialDelayMs: 1000
+          maxDelayMs: 30000
+          maxAttempts: 1000

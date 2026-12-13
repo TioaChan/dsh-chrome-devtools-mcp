@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <defs>
+    <clipPath id="cdWindow">
+      <rect x="44" y="58" width="252" height="184" rx="14"/>
+    </clipPath>
+  </defs>
+  <rect width="640" height="300" rx="20" fill="#f3f5f9"/>
+
+  <!-- inspected Chrome window -->
+  <rect x="44" y="58" width="252" height="184" rx="14" fill="#ffffff" stroke="#b7c3d2" stroke-width="2"/>
+  <g clip-path="url(#cdWindow)">
+    <rect x="46" y="60" width="248" height="36" fill="#e9eff7"/>
+    <rect x="190" y="96" width="106" height="146" fill="#f6f8fc"/>
+  </g>
+  <g fill="#9cacc0">
+    <circle cx="60" cy="78" r="3.4"/>
+    <circle cx="72" cy="78" r="3.4"/>
+    <circle cx="84" cy="78" r="3.4"/>
+  </g>
+  <path d="M190 96v146" fill="none" stroke="#c6d2e2" stroke-width="2"/>
+
+  <!-- page side: one element selected on the page -->
+  <rect x="64" y="116" width="104" height="16" rx="5" fill="#dbe6f4"/>
+  <rect x="64" y="144" width="76" height="16" rx="5" fill="#dbe6f4"/>
+  <rect x="64" y="180" width="88" height="40" rx="8" fill="#eef2f8" stroke="#1a73e8" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M78 188v14l3.6-3.4 2.6 6 3-1.4-2.6-5.9 4.9-.2z" fill="#1a73e8"/>
+
+  <!-- devtools side: rows of the inspected element -->
+  <g fill="#c2cedd">
+    <rect x="204" y="112" width="78" height="8" rx="4"/>
+    <rect x="204" y="130" width="60" height="8" rx="4"/>
+    <rect x="204" y="148" width="70" height="8" rx="4"/>
+  </g>
+  <rect x="204" y="166" width="78" height="8" rx="4" fill="#1a73e8"/>
+  <g fill="#a9b9cd">
+    <rect x="204" y="192" width="54" height="8" rx="4"/>
+    <rect x="204" y="210" width="66" height="8" rx="4"/>
+  </g>
+
+  <!-- round trip -->
+  <path d="M316 128h64m-9-9 9 9-9 9" fill="none" stroke="#1a73e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M380 190h-64m9-9-9 9 9 9" fill="none" stroke="#7b8b9f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- console and performance results -->
+  <rect x="400" y="58" width="196" height="184" rx="14" fill="#ffffff" stroke="#b7c3d2" stroke-width="2"/>
+  <g fill="#e4edf8">
+    <rect x="418" y="80" width="160" height="22" rx="6"/>
+    <rect x="418" y="112" width="160" height="22" rx="6"/>
+  </g>
+  <g>
+    <circle cx="430" cy="91" r="3.6" fill="#1a73e8"/>
+    <circle cx="430" cy="123" r="3.6" fill="#e0a02e"/>
+    <path d="M444 91h116m-116 32h96" fill="none" stroke="#9cacc0" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M430 190l16-16 14 10 18-24 16 12 14-8 22 18 20-14 16 14v8H418z" fill="#dbe6f4" stroke="#1a73e8" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

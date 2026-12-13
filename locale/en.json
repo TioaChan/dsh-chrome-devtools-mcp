@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Chrome DevTools",
+    "description": "Drives a local Chrome through the Chrome DevTools MCP server: navigate pages, read console and network activity, take screenshots, and record performance traces. Chrome starts on the first tool call. Usage statistics are off via --no-usage-statistics; performance tools may still send trace URLs to the Google CrUX API. It exposes the inspected browser content to the agent, so avoid pages holding data you do not want to share.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Chrome DevTools",
+    "description": "通过 Chrome DevTools MCP 服务驱动本机 Chrome：打开页面、查看控制台与网络请求、截图、录制性能 trace。首次调用工具时才会启动 Chrome。已用 --no-usage-statistics 关闭使用统计；性能工具仍可能把 trace URL 发送给 Google CrUX API。它会把被检查的浏览器内容暴露给助手，请避免用于包含敏感数据的页面。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
